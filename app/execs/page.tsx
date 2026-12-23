@@ -30,11 +30,13 @@ const teams = [
     {
         title: "Public Relations",
         names: "Eniola Omoniyi · Funbi Fasuba · Dami Akintunde",
+        notPictured: "Mouram Sirelkhatim, Public Relations Chair",
         image: "/execs/exec-team-07.jpg",
     },
     {
         title: "Chairs",
         names: "Mercy Ajagbe · Erioluwa Olubadejo · Chinaza Eyinnaya-Okidi",
+        notPictured: "Will Adebiyi, Membership Coordinator · Ishimwe Kamana, Graduate Liaison",
         image: "/execs/exec-team-08.jpg",
     },
 ];
@@ -109,19 +111,15 @@ export default function ExecsPage() {
                                     <p className="mt-1 text-sm leading-6 text-black/60">
                                         {team.names}
                                     </p>
+                                    {team.notPictured && (
+                                        <p className="mt-1 text-sm leading-6 text-black/60">
+                                            Not pictured: {team.notPictured}
+                                        </p>
+                                    )}
                                 </figcaption>
                             </figure>
                         ))}
                     </div>
-
-                    <aside className="mt-14 border-l-4 border-[#fdf152] bg-black px-6 py-6 text-white sm:px-8">
-                        <h2 className="font-serif text-2xl">Also on the team</h2>
-                        <p className="mt-3 leading-7 text-white/70">
-                            Mouram Sirelkhatim, Public Relations Chair · Will
-                            Adebiyi, Membership Coordinator · Ishimwe Kamana,
-                            Graduate Liaison
-                        </p>
-                    </aside>
                 </div>
             </section>
         </div>
